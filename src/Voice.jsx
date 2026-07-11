@@ -1,9 +1,11 @@
 
 import mic from "./assets/mic.png";
+import { useNavigate } from "react-router-dom";
 import React,{useState} from"react";
 function Voice(){
     const[recognizedText,setRecognizedText]=useState("");
     const[result,setResult]=useState("");
+    const navigate = useNavigate();
 
     const calculate = (text) => {
     try {
@@ -57,6 +59,12 @@ function Voice(){
 
 
     return (<>
+    <button
+  className="back-btn"
+  onClick={() => navigate("/")}
+>
+  ← Home
+</button>
     <div className="voice-dashboard">
     <h1>VOICE ASSISTANT</h1>
     <button onClick={startListening}>

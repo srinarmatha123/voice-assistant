@@ -1,7 +1,9 @@
 import React,{useState} from 'react';
+import { useNavigate } from "react-router-dom";
 function Button(){
     const[input,setInput]=useState("");
     const[result,setResult]=useState("");
+    const navigate = useNavigate();
     //for  storing number
     const calculation=(value)=>{
         if(input==0){
@@ -40,6 +42,12 @@ function Button(){
 
     
     return(<>
+    <button
+  className="back-btn"
+  onClick={() => navigate("/")}
+>
+  ← Home
+</button>
     <div className="calculator">
         <div className="displayScreen">
         <input type="text" value={input}readOnly/>
