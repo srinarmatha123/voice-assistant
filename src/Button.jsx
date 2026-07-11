@@ -42,13 +42,14 @@ function Button(){
 
     
     return(<>
-    <button
+    
+    <div className="calculator">
+        <button
   className="back-btn"
   onClick={() => navigate("/")}
 >
   ← Home
 </button>
-    <div className="calculator">
         <div className="displayScreen">
         <input type="text" value={input}readOnly/>
         
