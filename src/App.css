@@ -289,14 +289,20 @@ height:100vh;
   
   padding:10px;
  }
- .voice-text p{
-  text-align:center;
-  font-size:35px;
-  font-weight:bold;
-  color:darkturquoise;
-  margin-top:20px;
- }
+ 
   
  
- 
- 
+ .voice-text p{
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    color:#ff00aa;
+
+    letter-spacing:2px;
+    
+    
+
+
+   
+    transition:0.1s ease;
+}
